@@ -159,6 +159,7 @@ float matStatistic(float* timeMatr, int size){
 
 **Результаты эксперимента**     
 Полученные результаты эксперимента представим в таблицах, все значения указаны в секундах.     
+Количество ядер -2.     
 <table>  
  <tr>
     <td></td>
@@ -223,6 +224,70 @@ float matStatistic(float* timeMatr, int size){
  </tr>   
 </table>
 
+Количество ядер - 8.  
+<table>  
+ <tr>
+    <td></td>
+    <td>Математическое ожидание</td>
+    <td>Дисперсия</td>
+    <td>Доверительный интервал</td>
+ </tr>
+ <tr>
+    <td>Последовательно</td>
+    <td>11,02</td>
+    <td>0,14</td>
+    <td>[10,97;  11,06]</td>
+ </tr>
+ <tr>
+    <td>Pthread / 2 </td>
+    <td>5,12</td>
+    <td>0,33</td>
+    <td>[5,03;  5,21]</td>
+ </tr>
+ <tr>
+    <td>Pthread / 4 </td>
+    <td>3,186</td>
+    <td>0,092</td>
+    <td>[3,161;  3,213]</td>
+ </tr>
+ <tr>
+    <td>Pthread / 8 </td>
+    <td>2,362</td>
+    <td>0,223</td>
+    <td>[2,299;  2,426]</td>
+ </tr>
+ <tr>
+    <td>Pthread / 16 </td>
+    <td>2,171</td>
+    <td>0,037</td>
+    <td>[2,16;  2,181]</td>
+ </tr>
+
+ <tr>
+    <td>OpenMp / 2 </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+ </tr>
+ <tr>
+    <td>OpenMp / 4 </td>
+    <td>3,338</td>
+    <td>0,016</td>
+    <td>[3,334;  3,342]</td>
+ </tr>
+ <tr>
+    <td>OpenMp / 8 </td>
+    <td>2,267</td>
+    <td>0,114</td>
+    <td>[2,235;  2,301]</td>
+ </tr>
+ <tr>
+    <td>OpenMp / 16 </td>
+    <td> </td>
+    <td> </td>
+    <td></td>
+ </tr>   
+</table>
 По полученным значениям построим график зависимости математического ожидания времени выполнения от количества потоков.
 ![alt text](https://github.com/Nikitina-Ann/ParallelComputing/blob/master/%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%BA.PNG)
 ##6. Анализ результатов. 
