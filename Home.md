@@ -266,9 +266,9 @@ float matStatistic(float* timeMatr, int size){
 
  <tr>
     <td>OpenMp / 2 </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
+    <td>6,343</td>
+    <td>0,049</td>
+    <td>[6,329; 6,357]</td>
  </tr>
  <tr>
     <td>OpenMp / 4 </td>
@@ -284,9 +284,9 @@ float matStatistic(float* timeMatr, int size){
  </tr>
  <tr>
     <td>OpenMp / 16 </td>
-    <td> </td>
-    <td> </td>
-    <td></td>
+    <td>2,249</td>
+    <td>0,059</td>
+    <td>[2,232; 2,267]</td>
  </tr>   
 </table>
 ##6. Анализ результатов. 
